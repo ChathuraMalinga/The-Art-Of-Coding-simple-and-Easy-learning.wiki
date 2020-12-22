@@ -1,24 +1,24 @@
-* Full Stack Web Development, 
-* Technical Architect, 
-* Business Intelligence Software, 
-* API Integrations, 
-* eCommerce. 
-* PHP, 
-* JavaScript , 
-* HTML, 
+* [Full Stack Web Development](link)
+* [Technical Architect](link) 
+* [Business Intelligence Software](link) 
+* [API Integrations](link)
+* [eCommerce](link) 
+* [PHP](link)
+* [JavaScript](link)
+* [HTML](link)
 
-* SQL, 
-* SQLite,
-* MongoDB, 
+* [SQL](link)
+* [SQLite](link)
+* [MongoDB](link)
 
-* WordPress
-* Laravel, 
+* [WordPress](link)
+* [Laravel](link)
 
-* React
-* AngularJS,
-* Vue,
+* [React](link)
+* [Angular](link)
+* [Vue](link)
 
-* Bootstrap, 
+* [Bootstrap](link) 
 
 
-* Bootcamp,
+* [Bootcamp](link)
