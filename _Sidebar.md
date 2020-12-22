@@ -1,4 +1,4 @@
-* [Full Stack Web Development](link)
+* [Full Stack Web Development](Full-Stack-Web-Development)
 * [Technical Architect](link) 
 * [Business Intelligence Software](link) 
 * [API Integrations](link)
